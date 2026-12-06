@@ -1,0 +1,15 @@
+{
+  "id": "deveshupathak/pccf-13-digit-stack-cpu",
+  "title": "07 Digit-key target encoding + shallow tree stack (Kaggle CPU)",
+  "code_file": "07_digit_stack_cpu.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [
+    "playground-series-s6e11"
+  ],
+  "kernel_sources": []
+}

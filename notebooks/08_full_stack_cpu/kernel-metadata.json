@@ -1,0 +1,15 @@
+{
+  "id": "deveshupathak/pccf-14-full-stack-cpu",
+  "title": "08 Full stack (Kaggle CPU): stratified CV + rank blend",
+  "code_file": "08_full_stack_cpu.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [
+    "playground-series-s6e11"
+  ],
+  "kernel_sources": []
+}

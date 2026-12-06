@@ -1,0 +1,15 @@
+{
+  "id": "deveshupathak/pccf-04-ensemble-stacking",
+  "title": "04 Ensemble stacking",
+  "code_file": "04_ensemble_stacking.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [
+    "playground-series-s6e11"
+  ],
+  "kernel_sources": []
+}

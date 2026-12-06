@@ -1,0 +1,15 @@
+{
+  "id": "deveshupathak/pccf-18-deep-bag-cpu",
+  "title": "10 Deep bag member (Kaggle CPU)",
+  "code_file": "10_deep_bag_cpu.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [
+    "playground-series-s6e11"
+  ],
+  "kernel_sources": []
+}

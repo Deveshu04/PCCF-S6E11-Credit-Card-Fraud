@@ -1,0 +1,15 @@
+{
+  "id": "deveshupathak/pccf-06-final-submission",
+  "title": "05 Ensemble iteration and submission",
+  "code_file": "05_ensemble_iteration.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [
+    "playground-series-s6e11"
+  ],
+  "kernel_sources": []
+}

@@ -1,0 +1,15 @@
+{
+  "id": "deveshupathak/pccf-16-digit-quant-member-cpu",
+  "title": "09 Digit-quant member (Kaggle CPU)",
+  "code_file": "09_digit_quant_cpu.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [
+    "playground-series-s6e11"
+  ],
+  "kernel_sources": []
+}

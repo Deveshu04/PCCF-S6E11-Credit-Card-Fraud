@@ -1,0 +1,15 @@
+{
+  "id": "deveshupathak/pccf-02-feature-engineering",
+  "title": "02 Feature engineering",
+  "code_file": "02_feature_engineering.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [
+    "playground-series-s6e11"
+  ],
+  "kernel_sources": []
+}

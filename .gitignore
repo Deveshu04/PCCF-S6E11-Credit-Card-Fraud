@@ -1,49 +1,8 @@
-# Data
-data_raw/
-*.parquet
-*.npz
-*.npy
-*.pkl
-*.pth
-
-# Notebooks
-notebooks/*/*.ipynb
-notebooks/*/figures/
-.kaggle/
-
-# Python
-__pycache__/
-*.pyc
-.venv/
-venv/
-.env
-
-# IDE
-.vscode/
-.idea/
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Docs (gitignored per spec)
-docs/specs/
-docs/plans/
-
-# Kaggle outputs
-kaggle_out/
-
-# Everything else not explicitly kept
 *
+!.gitignore
 !README.md
 !requirements.txt
-!submission_metadata.json
-!sub_v26_*.csv
-!ref_lb_v23.json
-!pool_index/
-!pool_index/test_zone.npy
-!pool_index/test_zone2.npy
-!pool_index/test_zone3.npy
-!pool_index/test_dring.npy
-!pool_index/names.txt
-!.gitignore
+!notebooks/
+!notebooks/*/
+!notebooks/*/*.ipynb
+!notebooks/*/kernel-metadata.json

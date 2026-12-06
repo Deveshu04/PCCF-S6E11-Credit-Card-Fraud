@@ -1,0 +1,15 @@
+{
+  "id": "deveshupathak/pccf-03-baseline-models",
+  "title": "03 Baseline models",
+  "code_file": "03_baseline_models.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [
+    "playground-series-s6e11"
+  ],
+  "kernel_sources": []
+}
